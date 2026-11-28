@@ -2,7 +2,7 @@ name: CI
 
 on:
   push:
-    branches: [main]
+    branches: [master]
 
 env:
   IMAGE: us-west1-docker.pkg.dev/<project>/postcard/api
